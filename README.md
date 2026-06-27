@@ -1,4 +1,4 @@
-# Portafolio Clima Aysén - Módulo 5
+# Portafolio Módulo 5 - Clima de la Región de Aysén
 
 Aplicación web desarrollada como portafolio del Módulo 5 del programa Front-End Trainee.
 
@@ -101,7 +101,7 @@ La aplicación genera alertas simples según los datos calculados:
 ## Repositorio
 
 Enlace al repositorio público de GitHub:
-
+https://github.com/IngridSol/weather-frontend-m5
 
 ## Autora
 
